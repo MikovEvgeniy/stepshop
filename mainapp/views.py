@@ -1,7 +1,9 @@
 from django.shortcuts import render
 
 def index(request):
-    return render(request, 'index.html')
+    title = 'Главная - StepShop'
+    context = {'title': title, }
+    return render(request, 'index.html',context)
 
 
 def contacts(request):
@@ -12,12 +14,19 @@ def contacts(request):
 
 
 def about(request):
-    return render(request, 'about.html')
+    title = 'О нас - StepShop'
+    context = {'title': title, }
+
+    return render(request, 'about.html', context )
 
 
 def product(request):
-    return render(request, 'product.html')
+    title = 'Продукт - StepShop'
+    context = {'title': title, }
+    return render(request, 'product.html', context )
 
 
 def products(request):
-    return render(request, 'products.html')
+    title = 'Товары - StepShop'
+    context = {'title': title, }
+    return render(request, 'products.html', context )
